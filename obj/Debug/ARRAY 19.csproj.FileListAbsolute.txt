@@ -1,0 +1,7 @@
+C:\Users\alyssa\source\repos\ARRAY 19\bin\Debug\ARRAY 19.exe.config
+C:\Users\alyssa\source\repos\ARRAY 19\bin\Debug\ARRAY 19.exe
+C:\Users\alyssa\source\repos\ARRAY 19\bin\Debug\ARRAY 19.pdb
+C:\Users\alyssa\source\repos\ARRAY 19\obj\Debug\ARRAY 19.csproj.AssemblyReference.cache
+C:\Users\alyssa\source\repos\ARRAY 19\obj\Debug\ARRAY 19.csproj.CoreCompileInputs.cache
+C:\Users\alyssa\source\repos\ARRAY 19\obj\Debug\ARRAY 19.exe
+C:\Users\alyssa\source\repos\ARRAY 19\obj\Debug\ARRAY 19.pdb
